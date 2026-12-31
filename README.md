@@ -28,3 +28,7 @@ Scoring.strikeStreak(rolls) -- 0
 | `totals(rolls)` | 프레임별 누적 점수. 보너스가 아직 안 정해진 프레임은 `nil` |
 | `marks(rolls)` | 점수판에 쓰는 표시. `X` 스트라이크, `/` 스페어, `-` 0핀 |
 | `strikeStreak(rolls)` | 마지막 공까지 이어진 연속 스트라이크 수 (더블, 터키) |
+
+## 라이선스
+
+MIT. 자세한 내용은 [LICENSE](LICENSE)에 있습니다.
